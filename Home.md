@@ -9,3 +9,4 @@
 * [查询字符串函数](https://github.com/acwong00/blog/wiki/JavaScript-%E6%9F%A5%E8%AF%A2%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%87%BD%E6%95%B0)
 * [判断两个数字相等（在误差范围内）](https://github.com/acwong00/blog/wiki/JavaScript-%E5%88%A4%E6%96%AD%E4%B8%A4%E4%B8%AA%E6%95%B0%E5%AD%97%E7%9B%B8%E7%AD%89%EF%BC%88%E5%9C%A8%E8%AF%AF%E5%B7%AE%E8%8C%83%E5%9B%B4%E5%86%85%EF%BC%89)
 * [判断负零](https://github.com/acwong00/blog/wiki/JavaScript-%E5%88%A4%E6%96%AD%E8%B4%9F%E9%9B%B6)
+* [使用 ~ 操作符进行 indexOf() 的真值判断](https://github.com/acwong00/blog/wiki/JavaScript-%E4%BD%BF%E7%94%A8-~-%E6%93%8D%E4%BD%9C%E7%AC%A6%E4%BB%A3%E6%9B%BF-indexOf()-%E7%9A%84%E7%9C%9F%E5%80%BC%E5%88%A4%E6%96%AD)
