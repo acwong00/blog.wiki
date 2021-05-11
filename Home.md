@@ -2,6 +2,7 @@
 
 * [解决 Android 浏览器下 line height 垂直居中偏离问题](https://github.com/acwong00/blog/wiki/CSS-%E8%A7%A3%E5%86%B3-Android-%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8B-line-height-%E5%9E%82%E7%9B%B4%E5%B1%85%E4%B8%AD%E5%81%8F%E7%A6%BB%E9%97%AE%E9%A2%98)
 * [过长标题截断成省略号](https://github.com/acwong00/blog/wiki/CSS-%E8%BF%87%E9%95%BF%E6%A0%87%E9%A2%98%E6%88%AA%E6%96%AD%E6%88%90%E7%9C%81%E7%95%A5%E5%8F%B7)
+* [Safari浏览器不设置title属性依然显示tooltip问题](https://github.com/acwong00/blog/wiki/Safari%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8D%E8%AE%BE%E7%BD%AEtitle%E5%B1%9E%E6%80%A7%E4%BE%9D%E7%84%B6%E6%98%BE%E7%A4%BAtooltip%E9%97%AE%E9%A2%98)
 
 # JavaScript
 
